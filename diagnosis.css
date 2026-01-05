@@ -1,0 +1,197 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f0fdf4;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 60px;
+  background: white;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #16a34a;
+}
+
+
+.main {
+  display: grid;
+  grid-template-columns: 30% 70%;
+  gap: 20px;
+  padding: 20px;
+}
+
+
+.panel {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+}
+
+.kiri label {
+  display: block;
+  margin: 10px 0;
+  background: #f0fdf4;
+  padding: 10px 15px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.kiri label:hover {
+  background: #dcfce7;
+}
+
+.kiri button {
+  margin-top: 20px;
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 10px;
+  background: #16a34a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.kanan .hint {
+  color: #6b7280;
+  margin-bottom: 15px;
+}
+
+#hasil {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.result-card {
+  background: #ecfdf5;
+  border-left: 6px solid #16a34a;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.result-card strong {
+  font-size: 18px;
+}
+
+.placeholder {
+  color: #6b7280;
+}
+
+.beranda {
+  display: inline-block;
+  padding: 6px 15px;
+  background-color: #16a34a;
+  color: rgb(255, 255, 255);
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 400;
+  transition: 0.3s ease;
+}
+.beranda:hover {
+  background-color: #15803d;
+  transform: scale(1.03);
+}
+
+.result-card {
+  position: relative;
+}
+
+.persen {
+  position: absolute;
+  top: 12px;
+  right: 15px;
+  background: #16a34a;
+  color: white;
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+
+#formGejala {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0px 5px;
+}
+
+
+#formGejala button {
+  grid-column: span 2;
+}
+
+.panel {
+  max-height: calc(100vh - 140px);
+  overflow: hidden;
+}
+
+.kiri {
+  overflow-y: auto;
+  position: sticky;
+  top: 30px;
+}
+
+.kanan {
+  overflow-y: auto;
+}
+
+
+body {
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.main {
+  height: calc(100vh - 90px); /* navbar height */
+  overflow: hidden;
+}
+
+
+.kiri {
+  position: sticky;
+  top: 0px;
+  height: fit-content;
+  max-height: calc(100vh - 140px);
+  overflow-y: auto;
+}
+
+/* PANEL KANAN */
+.kanan {
+  height: 88%;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+/* JUDUL HASIL - TETAP DI ATAS */
+.kanan h2 {
+  position: sticky;
+  background: white;
+  z-index: 10;
+  margin-bottom: 10px;
+}
+
+/* SUBTEKS */
+.kanan .hint {
+  position: sticky;
+  margin-top: 0px;
+  background: white;
+  padding-bottom: 10px;
+  z-index: 9;
+}
+
+/* AREA YANG BOLEH SCROLL */
+#hasil {
+  overflow-y: auto;
+  padding-right: 10px;
+  margin-top: 10px;
+}

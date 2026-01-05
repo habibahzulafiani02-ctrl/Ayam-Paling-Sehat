@@ -1,0 +1,153 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: system-ui, sans-serif;
+}
+
+body {
+  background: #f6faf7;
+  color: #1f2937;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 60px;
+  background: white;
+  box-shadow: 0 1px 6px rgba(0,0,0,0.05);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 20px;
+  color: #16a34a;
+}
+
+.menu a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #ffffff;
+}
+
+.hero {
+  text-align: center;
+  padding: 80px 20px;
+}
+
+.hero h1 {
+  font-size: 42px;
+}
+
+.hero span {
+  color: #16a34a;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 10px auto;
+  color: #6b7280;
+}
+
+.card {
+  background: white;
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.card button {
+  margin-top: 20px;
+  background: #16a34a;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 10px;
+  color: white;
+  cursor: pointer;
+}
+
+
+.info {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 0 20px;
+  margin-top: 0px;
+}
+
+.box {
+  background: #ecfdf5;
+  padding: 25px;
+  border-radius: 14px;
+  text-align: center;
+}
+
+.hasil {
+  text-align: center;
+  font-size: 18px;
+  margin-bottom: 40px;
+}
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  color: #6b7280;
+  margin-bottom: 30px;
+}
+
+.btn-diagnosis {
+  display: inline-block;
+  margin-top: 20px;
+  padding: 14px 28px;
+  background-color: #16a34a;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.btn-diagnosis:hover {
+  background-color: #15803d;
+  transform: scale(1.03);
+}
+.beranda {
+  display: inline-block;
+  padding: 6px 15px;
+  background-color: #16a34a;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 400;
+  transition: 0.3s ease;
+}
+
+.beranda:hover {
+  background-color: #15803d;
+  transform: scale(1.03);
+}
+.database {
+  display: inline-block;
+  padding: 6px 15px;
+  background-color: #16a34a;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-weight: 400;
+  transition: 0.3s ease;
+}
+
+.database:hover {
+  background-color: #15803d;
+  transform: scale(1.03);
+}
+
+body {
+  height: 100vh;
+  overflow: hidden;
+}

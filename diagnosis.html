@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Diagnosis Ayam</title>
+  <link rel="stylesheet" href="diagnosis.css">
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="logo">💚 AyamSehat</div>
+  <div class="menu">
+    <a href="index.html" class="beranda">Beranda</a>
+  </div>
+</nav>
+
+<section class="main">
+
+  <div class="panel kiri">
+    <h2>Checklist Gejala</h2>
+    <p>Pilih gejala yang dialami ayam</p>
+
+    <form id="formGejala">
+      <label><input type="checkbox" value="lesu"> Lesu</label>
+      <label><input type="checkbox" value="nafsu makan turun"> Nafsu makan turun</label>
+      <label><input type="checkbox" value="diare"> Diare</label>
+      <label><input type="checkbox" value="bulu kusam"> Bulu kusam</label>
+      <label><input type="checkbox" value="kejang"> Kejang</label>
+      <label><input type="checkbox" value="sayap lunglai"> Sayap lunglai</label>
+      <label><input type="checkbox" value="kotoran hijau"> Kotoran hijau</label>
+      <label><input type="checkbox" value="jengger kebiruan"> Jengger kebiruan</label>
+      <label><input type="checkbox" value="nafas tersengal"> Nafas tersengal</label>
+      <label><input type="checkbox" value="kotoran putih"> Kotoran putih</label>
+      <label><input type="checkbox" value="pendarahan dubur"> Pendarahan di dubur</label>
+      <label><input type="checkbox" value="bintik hitam"> Bintik hitam</label>
+      <label><input type="checkbox" value="perut buncit"> Perut buncit</label>
+      <label><input type="checkbox" value="hidung berair"> Hidung berair</label>
+      <label><input type="checkbox" value="mata bengkak"> Mata bengkak</label>
+      <label><input type="checkbox" value="ngorok"> Ngorok</label>
+      <label><input type="checkbox" value="mata berair"> Mata berair</label>
+
+
+      <button type="button" onclick="diagnosa()">Proses Diagnosis</button>
+    </form>
+  </div>
+
+
+  <div class="panel kanan">
+    <h2>Hasil Diagnosis</h2>
+    <p class="hint">Hasil berdasarkan kecocokan gejala</p>
+
+    <div id="hasil">
+      <p class="placeholder">Silakan pilih gejala terlebih dahulu.</p>
+    </div>
+  </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
